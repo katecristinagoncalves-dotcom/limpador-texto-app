@@ -1,0 +1,1 @@
+# limpador-texto-app
